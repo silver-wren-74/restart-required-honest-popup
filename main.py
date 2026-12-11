@@ -1,11 +1,11 @@
 import os
 
-# Revision 3 (after kit check): "waited for" makes the popup admit it
-# deliberately timed the restart for the worst moment — the honesty
-# is the joke. Still ~100 chars, ends on telling Maya.
+# Revision 4: name the exact time Maya asked for the screen-share
+# (9:04) for vivid specificity; keep the admitted timing and the
+# social-consequence ending. 112 chars, inside the 199 gate.
 LINE = (
-    "Restart in 10s: I waited for Maya's screen-share, tab 40, and "
-    "your unsaved deck — tell her it died brave."
+    "Restart in 10s: I waited for Maya's 9:04 screen-share, tab 40, "
+    "and your unsaved deck — tell her it died brave."
 )
 
 
