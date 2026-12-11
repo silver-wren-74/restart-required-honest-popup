@@ -1,10 +1,11 @@
 import os
 
-# Revision 2: cut to ~100 chars, end on an action with a social
-# consequence (tell Maya) instead of explaining the joke.
+# Revision 3 (after kit check): "waited for" makes the popup admit it
+# deliberately timed the restart for the worst moment — the honesty
+# is the joke. Still ~100 chars, ends on telling Maya.
 LINE = (
-    "Restart in 10s: I picked Maya's screen-share, tab 40, and your "
-    "unsaved deck — tell her it died brave."
+    "Restart in 10s: I waited for Maya's screen-share, tab 40, and "
+    "your unsaved deck — tell her it died brave."
 )
 
 
