@@ -4,8 +4,8 @@ import os
 # (9:04) for vivid specificity; keep the admitted timing and the
 # social-consequence ending. 112 chars, inside the 199 gate.
 LINE = (
-    "Restart in 10s: I waited for Maya's 9:04 screen-share, tab 40, "
-    "and your unsaved deck — tell her it died brave."
+    "Restarting in 10s: I waited for Maya's 9:04 screen-share, tab 40, "
+    "and your unsaved deck — tell Maya it died brave."
 )
 
 
